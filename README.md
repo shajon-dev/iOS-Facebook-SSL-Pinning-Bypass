@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🔐 iOS-Facebook-SSL-Pinning-Bypass
-📡 Capture and inspect Facebook's network traffic on iOS — no jailbreak required.
+SSL pinning bypass for Facebook on iOS to inspect HTTPS traffic on non-jailbroken devices.
 
 > 💡 **GOOD NEWS:** You do **not** need a jailbroken device to use this! It works flawlessly on **non-jailbroken** devices and has been successfully tested using **Mitmproxy**.
 
@@ -10,14 +10,14 @@
 ---
 
 ## 📌 Latest Bypassed and Tested App Details
-- App version: **581.0.0.64.71**
+- App version: **590.1.0.69.143**
 - Tools Used for test: [Mitmproxy](https://mitmproxy.org/), [Reqable](https://reqable.com/).
 - For any inquiries, please contact me on Telegram [https://t.me/SHAJON](https://t.me/SHAJON)
 
 ---
 
 ## 🎥 Evidence
-![Facebook iOS](assets/v581.jpg)
+![Facebook iOS](assets/v590.png)
 
 ---
 
@@ -53,19 +53,19 @@
   <tbody>
     <tr>
       <td rowspan="3" align="center"><code>com.facebook.Facebook</code></td>
-      <td align="center">581.0.0.64.71</td>
+      <td align="center">590.1.0.69.143</td>
       <td align="center">✅ Bypassed</td>
       <td align="center">✅ Yes</td>
       <td align="center"><a href="https://t.me/SHAJON">Contact Telegram</a></td>
     </tr>
     <tr>
-      <td align="center">520.0.0.38.101</td>
+      <td align="center">540.0.0.44.68</td>
       <td align="center">✅ Bypassed</td>
       <td align="center">✅ Yes</td>
       <td align="center"><a href="https://github.com/shajon-dev/iOS-Facebook-SSL-Pinning-Bypass/releases">Download Link</a></td>
     </tr>
     <tr>
-      <td align="center">500.0.0.52.98</td>
+      <td align="center">520.0.0.38.101</td>
       <td align="center">✅ Bypassed</td>
       <td align="center">✅ Yes</td>
       <td align="center"><a href="https://github.com/shajon-dev/iOS-Facebook-SSL-Pinning-Bypass/releases">Download Link</a></td>
@@ -86,17 +86,19 @@
 ---
 
 ## 📱 Requirements
-1. 📱 **Operating System:** iOS or iPadOS 17.0 and above.
-2. 🔓 **Device Status:** Non-jailbroken devices are fully supported (no jailbreak required).
+1. 📱 **Operating System:** iOS or iPadOS 16.3 and above.
+2. 🔓 **Device Status:** Works on standard **non-jailbroken** devices (no jailbreak required; jailbroken devices are also supported).
 3. 🔄 **Traffic Analysis Tools:** A proxy tool for network traffic interception, such as [Mitmproxy](https://mitmproxy.org/) or [Reqable](https://reqable.com/).
 
 ---
 
 ## 🔧 Setup Process
- 1. ⬇️ **Download the IPA file** from the repository's Releases section.
- 2. 🔄 **Install the IPA** using [Feather](https://github.com/CLARATION/Feather) or [Ksign](https://github.com/Nyasami/Ksign). *(Note: Use your personal certificate. Do NOT use public iOS IPA signing certificates.)*
+ 1. ⬇️ **Download the IPA file** from our Telegram bot ([https://t.me/sslbypass_bot](https://t.me/sslbypass_bot)).
+ 2. 🔄 **Install the IPA** using any IPA signer app from **[https://sign.shajon.dev/](https://sign.shajon.dev/)** to sign and install the `.ipa` on your device.
+    - 🎥 *Need help installing?* Open **[https://t.me/sslbypass_bot](https://t.me/sslbypass_bot)** and check the **Tutorial** section for a step-by-step video guide.
  3. ⚙️ **Configure the local proxy** (e.g., mitmproxy) in your device's Wi-Fi settings.
- 4. 🚀 **Open the Facebook app**. You will immediately see a popup: *"Allow 'Facebook' to find devices on local networks?"*. ⚠️ You **MUST** tap **Allow**. Once allowed, all traffic will be seamlessly captured in `mitmproxy/mitmweb` without any issues.
+ 4. 🚀 **Open the Facebook app**. You will immediately see a popup: **"Allow 'Facebook' to find devices on local networks?"**.
+ ⚠️ You **MUST** tap **Allow**. Once allowed, all traffic will be seamlessly captured in `mitmproxy/mitmweb` without any issues.
 
 ---
 
